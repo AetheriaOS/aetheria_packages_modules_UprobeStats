@@ -27,7 +27,7 @@ aidl_interface {
     name: "uprobestats-service-aidl",
     srcs: [":uprobestats-service-aidl-sources"],
     unstable: true,
-    min_sdk_version: "36",
+    min_sdk_version: "current",
     backend: {
         java: {
             additional_libs: ["framework-annotations-lib"],
