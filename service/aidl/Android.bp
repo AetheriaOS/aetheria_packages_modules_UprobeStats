@@ -35,6 +35,7 @@ aidl_interface {
         },
         rust: {
             apex_available: ["com.android.uprobestats"],
+            min_sdk_version: "36",
         },
     },
 }
